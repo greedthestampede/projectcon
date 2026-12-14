@@ -54,6 +54,6 @@ Em domínio próprio ou em `usuario.github.io` isso não é necessário.
 
 ## Versão anterior
 
-A pasta `versao-anterior/` tem o site como era antes da migração para o Next 16 (Next 13.5.11 +
-React 18). Está aqui para comparação e pode ser apagada quando a migração for aprovada. Veja o
-README dela.
+O site como era antes da migração para o Next 16 (Next 13.5.11 + React 18) está no commit `5d1f88e`.
+Uma cópia dele pode existir na pasta `versao-anterior/`, que o git ignora: ela serve só para comparar
+localmente e pode ser apagada quando a migração for aprovada.
