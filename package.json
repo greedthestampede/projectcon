@@ -5,21 +5,20 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "start": "npx --yes serve@latest out"
   },
   "dependencies": {
     "@splidejs/react-splide": "^0.7.12",
-    "embla-carousel-autoplay": "^8.0.0-rc11",
-    "embla-carousel-react": "^8.0.0-rc11",
-    "next": "^13.4.13",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "reactjs-popup": "^2.0.5"
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-react": "^8.6.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reactjs-popup": "^2.0.6"
   },
   "devDependencies": {
     "@types/node": "^20.3.3",
-    "@types/react": "18.2.14",
+    "@types/react": "^19.3.4",
     "typescript": "5.1.6"
   }
 }

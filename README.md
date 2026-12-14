@@ -1,34 +1,59 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ProjectCon — site institucional
 
-## Getting Started
+Site estático feito com **Next.js 16** (App Router) e **React 19**. O comando `npm run build`
+gera arquivos estáticos na pasta `out/`, que podem ser publicados no GitHub Pages ou em qualquer
+hospedagem de arquivos.
 
-First, run the development server:
+## Comandos
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+| Comando         | O que faz                                                                  |
+| --------------- | -------------------------------------------------------------------------- |
+| `npm install`   | instala as dependências                                                    |
+| `npm run dev`   | servidor de desenvolvimento em <http://localhost:3000>                     |
+| `npm run build` | gera o site estático na pasta `out/`                                       |
+| `npm start`     | abre a pasta `out/` num servidor local, para conferir o resultado do build |
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> Rode `npm install` (ou `npm ci`) no mesmo sistema operacional em que vai usar o projeto. Não copie
+> a pasta `node_modules` entre Windows e Linux: ela traz binários específicos de cada sistema.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Formulário de contato
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+As mensagens do formulário chegam por e-mail através do [FormSubmit](https://formsubmit.co), um
+serviço gratuito que **não exige cadastro**. O e-mail que recebe as mensagens fica em
+`src/app/config.js`.
 
-## Learn More
+**Para trocar o e-mail de destino:**
 
-To learn more about Next.js, take a look at the following resources:
+1. Abra `src/app/config.js` e troque o valor de `EMAIL_DESTINO` pelo novo e-mail
+   (ou defina `NEXT_PUBLIC_EMAIL_DESTINO` ao gerar o site).
+2. Gere o site de novo (`npm run build`) e publique a pasta `out/`.
+3. Faça **um envio de teste** pelo site publicado. O FormSubmit manda um e-mail de ativação para o
+   endereço novo: abra-o e clique em **Activate Form**. Isso é feito uma única vez por endereço;
+   depois as mensagens chegam normalmente. Se o e-mail de ativação não chegar, olhe a caixa de spam.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Observações:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- O FormSubmit é um serviço de terceiros e não garante disponibilidade. Se ele falhar, o formulário
+  tenta enviar 3 vezes e, se não conseguir, mostra uma mensagem de erro com um link para o visitante
+  enviar por e-mail.
+- Para o e-mail não aparecer no código do site, depois de ativar use no lugar dele o código aleatório
+  que o FormSubmit envia.
+- O FormSubmit guarda as mensagens por 30 dias.
+- O envio fica isolado em `src/app/Componentes/Contato/enviarContato.js`: para usar outro serviço no
+  futuro, basta trocar essa função.
 
-## Deploy on Vercel
+## Publicar no GitHub Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. `npm run build`
+2. Publique o **conteúdo** da pasta `out/` (por exemplo, com a ação oficial do GitHub Pages). O arquivo
+   `.nojekyll` já vai junto: sem ele, o GitHub Pages ignora a pasta `_next` e o site fica sem estilos.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Se o site ficar numa subpasta (`usuario.github.io/nome-do-repositorio`), é preciso configurar `basePath`
+no `next.config.js` e ajustar os caminhos de imagem escritos à mão (`src="/logos.png"` e semelhantes).
+Em domínio próprio ou em `usuario.github.io` isso não é necessário.
+
+## Versão anterior
+
+A pasta `versao-anterior/` tem o site como era antes da migração para o Next 16 (Next 13.5.11 +
+React 18). Está aqui para comparação e pode ser apagada quando a migração for aprovada. Veja o
+README dela.

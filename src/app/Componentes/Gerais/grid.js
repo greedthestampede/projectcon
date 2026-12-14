@@ -9,6 +9,7 @@ export default function Grid() {
          <nav className={styles.navBar}>
         <Link
               href="/"
+              prefetch={false}
               className={styles.navLogo}
               rel="noopener noreferrer"
             >
@@ -23,6 +24,7 @@ export default function Grid() {
         </Link>
         <Link
           href="/projetos"
+          prefetch={false}
           className={styles.card}
           rel="noopener noreferrer"
         >
@@ -33,6 +35,7 @@ export default function Grid() {
   
         <Link
           href="/sobre_nos"
+          prefetch={false}
           className={styles.card}
           rel="noopener noreferrer"
         >
@@ -43,6 +46,7 @@ export default function Grid() {
   
         <Link
           href="/contatos"
+          prefetch={false}
           className={styles.card}
           rel="noopener noreferrer"
         >

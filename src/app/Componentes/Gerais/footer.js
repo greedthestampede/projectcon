@@ -6,10 +6,10 @@ export default function Footer() {
         <div className={styles.foot}>
       <div className={styles.footCentro}>
       <div className={styles.chamada_footAlternado}>
-        <Link href="/">Página Inicial</Link>
-        <Link href="/projetos">Projetos</Link>
-        <Link href="/sobre_nos">Sobre Nós</Link>
-        <Link href="/contatos">Contatos</Link>
+        <Link href="/" prefetch={false}>Página Inicial</Link>
+        <Link href="/projetos" prefetch={false}>Projetos</Link>
+        <Link href="/sobre_nos" prefetch={false}>Sobre Nós</Link>
+        <Link href="/contatos" prefetch={false}>Contatos</Link>
       </div>
       <div className={styles.chamada_foot}>
         <h3 className={styles.tituloFoot}>Telefone</h3>
