@@ -32,7 +32,7 @@ export default function Atuacao() {
         </div>
         <div className={styles.textolado}>
           <Splide className={styles.conjuntoSplide} options={{type: 'loop', perPage: 3, autoplay: false, rewind: true, pauseOnHover: false, pauseOnFocus: false, snap: true, padding: { left: '1rem', right: '1rem' }, gap: '1rem', arrows: false, breakpoints: { 950: { perPage: 2, arrows: true }, 640: { perPage: 1 } }}} aria-label="Áreas de Atuação">
-              <Popup trigger={<SplideSlide>
+              <Popup trigger={<SplideSlide suppressHydrationWarning>
                 <div className={styles.cartaoAtuacao} onClick={() => setOpenFirst(o => !o)}>
                   <h2 className={styles.cartaoTitulo}>Abastecimento de Água</h2>
                   <img src="/abastecimento-agua.png" className={styles.cartaoImagem} alt="Image 1"/>
@@ -56,7 +56,7 @@ export default function Atuacao() {
                   <p className={styles.cartaoTexto}>O planejamento do abastecimento de água é uma tarefa complexa, mas é essencial para garantir que todos tenham acesso à água potável e para proteger o meio ambiente.</p>
                 </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
             <div className={styles.cartaoAtuacao} onClick={() => setOpenSecond(a => !a)}>
                 <h2 className={styles.cartaoTitulo}>Esgotamento Sanitário</h2>
                 <img src="/esgotamento-sanitario.png" className={styles.cartaoImagem} alt="Image 2"/>
@@ -77,7 +77,7 @@ export default function Atuacao() {
 		            <p className={styles.cartaoTexto}>A universalização do esgotamento sanitário é uma meta importante para a Agenda 2030 das Nações Unidas. Ela é essencial para alcançar os Objetivos de Desenvolvimento Sustentável (ODS), como a erradicação da pobreza, a redução da desigualdade e a proteção do meio ambiente. No entanto, há muitos desafios para alcançar a universalização do esgotamento sanitário</p>
             </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
             <div className={styles.cartaoAtuacao} onClick={() => setOpenThird(a => !a)}>
                 <h2 className={styles.cartaoTitulo}>Resíduos Sólidos e Limpeza Urbana</h2>
                 <img src="/residuos-solidos.png" className={styles.cartaoImagem} alt="Image 3"/>
@@ -103,7 +103,7 @@ export default function Atuacao() {
 		            <p className={styles.cartaoTexto}>O planejamento dos serviços de limpeza urbana e manejo dos resíduos sólidos é uma tarefa complexa que exige uma equipe técnica qualificada e com ampla experiência.</p>	
               </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
                 <div className={styles.cartaoAtuacao} onClick={() => setOpenFourth(o => !o)}>
                   <h2 className={styles.cartaoTitulo}>Drenagem</h2>
                   <img src="/drenagem.png" className={styles.cartaoImagem} alt="Image 4"/>
@@ -116,7 +116,7 @@ export default function Atuacao() {
                   <p className={styles.cartaoTexto}>Possuir uma drenagem urbana eficiente é fundamental para qualquer cidade e com o crescimento constante delas, consequentemente ocorre a impermeabilização do local, que por sua vez impede o escoamento e infiltração das águas pluviais no solo. Tendo isso em mente, o sistema de drenagem deve acompanhar o aumento da urbanização das cidades, a fim de evitar transtornos como: alagamentos e inundações.</p>
                 </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
             <div className={styles.cartaoAtuacao} onClick={() => setOpenFifth(a => !a)}>
                 <h2 className={styles.cartaoTitulo}>Meio Ambiente</h2>
                 <img src="/meio-ambiente.png" className={styles.cartaoImagem} alt="Image 5"/>
@@ -130,7 +130,7 @@ export default function Atuacao() {
 		            <p className={styles.cartaoTexto}>No que diz respeito ao desenvolvimento ecologicamente correto de empresas, seja no estudo, desenvolvimento ou implantação de projetos, há a necessidade de considerar os impactos que a atividade a ser desenvolvida causará ao meio ambiente, de modo que, além de atender a legislação, possua um bom planejamento e a proposição de soluções inovadoras e eficientes.</p>
             </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
             <div className={styles.cartaoAtuacao} onClick={() => setOpenSixth(a => !a)}>
                 <h2 className={styles.cartaoTitulo}>Recursos Hídricos</h2>
                 <img src="/recursos-hidricos.png" className={styles.cartaoImagem} alt="Image 6"/>
@@ -144,7 +144,7 @@ export default function Atuacao() {
 		            <p className={styles.cartaoTexto}>Através do uso de instrumentos específicos para projeções de demanda e diagnóstico da situação atual é possível definir um planejamento de acordo com a situação, detalhando as melhores alternativas a serem adotadas, visto que cada uma possui suas peculiaridades, posteriormente, é definida a estratégia para a execução da alternativa proposta.</p>	
               </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
                 <div className={styles.cartaoAtuacao} onClick={() => setOpenSeventh(o => !o)}>
                   <h2 className={styles.cartaoTitulo}>Desenvolvimento Urbano e Territorial</h2>
                   <img src="/planejamento-urbano.png" className={styles.cartaoImagem} alt="Image 7"/>
@@ -166,7 +166,7 @@ export default function Atuacao() {
                   <p className={styles.cartaoTexto}>Os problemas relacionados ao crescimento desordenado das cidades não se limitam a esses acima citados. Progredir é fundamental e esse processo deve ser muito bem planejado, de modo que seja equilibrado e otimizado, favorecendo os cidadãos com uma melhor qualidade de vida. Planejamento urbano é a palavra-chave para o crescimento ordenado de cidades.</p>
                 </div>
             </Popup>
-            <Popup trigger={<SplideSlide>
+            <Popup trigger={<SplideSlide suppressHydrationWarning>
             <div className={styles.cartaoAtuacao} onClick={() => setOpenEighth(a => !a)}>
                 <h2 className={styles.cartaoTitulo}>Transporte</h2>
                 <img src="/transportes.png" className={styles.cartaoImagem} alt="Image 2"/>

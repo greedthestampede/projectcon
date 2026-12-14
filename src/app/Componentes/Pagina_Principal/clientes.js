@@ -16,7 +16,6 @@ export default function Clientes() {
               alt="Logo Cliente Placeholder"
               width={2992}
               height={2011}
-              priority
             />
           </div>
       </div>
