@@ -6,6 +6,8 @@
 //   3. Faça UM envio de teste pelo site publicado. O FormSubmit manda um e-mail de
 //      ativação para o endereço novo: abra-o e clique em "Activate Form". Isso é
 //      feito uma única vez por endereço; depois as mensagens chegam normalmente.
+//      O FormSubmit é lento: a resposta desse primeiro envio e a página de ativação podem levar
+//      1 a 2 minutos. É normal, espere. (Detalhes no README.)
 //
 // Dica opcional: depois de ativar, o FormSubmit envia um código aleatório. Dá para
 // colocar esse código aqui no lugar do e-mail, assim o e-mail não aparece no código
