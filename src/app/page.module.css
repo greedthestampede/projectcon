@@ -30,15 +30,44 @@
   color: white;
   background-color: #31495B;
   width: 30%;
-  height: 100%;
+  /* Altura: "auto" + "stretch" faz a caixa esticar até a altura da linha, que é a do .textolado
+     (conteúdo + 2rem de espaço em cima e 2rem embaixo). Antes era "height: 100%", que nunca
+     esticava: a caixa ficava com a altura dos próprios paddings (cerca de 1/3 da largura da
+     janela) e terminava antes do conteúdo quando ele era alto (Clientes, Último Trabalho).
+     Os 15% de padding continuam valendo como altura mínima, então seções de conteúdo baixo
+     (Biografia, Missão) ficam como estavam. */
+  height: auto;
+  align-self: stretch;
   padding-top: 15%;
   padding-bottom: 15%;
-  min-height: 100%;
   min-width: 30%;
   max-width: 500px;
   -webkit-border-radius: 0px 40px 0px 40px;
   -moz-border-radius: 0px 40px 0px 40px;
   border-radius: 0px 40px 0px 40px;
+}
+
+/* Caixa escura ao lado do conteúdo (celular fica de fora: lá a caixa é uma barra acima do texto).
+   A caixa passa 2rem ACIMA do conteúdo, por causa do padding do .textolado. Para passar os mesmos
+   2rem ABAIXO, o último elemento do .textolado não pode ter margem/padding próprio embaixo:
+   - o padding-bottom de 1rem dos parágrafos e a margem de 1.5% da imagem de Clientes;
+   - a margem do último item da lista de Valores;
+   - os pontinhos do carrossel de Áreas de Atuação, que ficam 0.5rem acima do fim do carrossel. */
+@media (min-width: 641px) {
+  .textolado > :last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .textolado > :last-child > :last-child {
+    margin-bottom: 0;
+  }
+
+  /* (escrito como ".textolado > .conjuntoSplide" para ter a mesma força da regra ":last-child" acima
+     e ganhar dela por vir depois, já que o carrossel é justamente o último filho) */
+  .textolado > .conjuntoSplide {
+    margin-bottom: -0.5rem;
+  }
 }
 
 .clientesLogo {
