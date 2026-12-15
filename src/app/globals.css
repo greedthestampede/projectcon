@@ -65,3 +65,16 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+/* Popups das "Áreas de Atuação" (reactjs-popup).
+   A caixa .popup-content que a biblioteca cria se estica pela largura da página, mesmo com o
+   painel visível (.popupJanela) mais estreito, e clicar ao lado do painel era tratado como clicar
+   "dentro" do popup, então não fechava. Aqui só o painel (e o X, que fica dentro dele) recebe
+   cliques: o resto da caixa deixa o clique passar e clicar fora do painel fecha o popup.
+   O !important é necessário porque a biblioteca define pointer-events: auto direto no elemento. */
+.popup-content {
+  pointer-events: none !important;
+}
+.popup-content > * {
+  pointer-events: auto;
+}
