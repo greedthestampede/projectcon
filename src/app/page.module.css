@@ -592,6 +592,11 @@ nav.navBar {
   background-color: #bfecfff3;
   max-width: 75%;
   height: auto;
+  /* 1.5rem em cima e embaixo: o X sai 1rem acima do painel e precisa ficar dentro da tela, e quando
+     o popup é mais alto que a tela é essa folga que sobra acima e abaixo ao rolar. Como a folga é
+     igual dos dois lados, o popup que cabe na tela continua centralizado como antes. */
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
   margin-left: auto;
   margin-right: auto;
 }

@@ -78,3 +78,14 @@ a {
 .popup-content > * {
   pointer-events: auto;
 }
+
+/* Popup mais alto que a tela (comum no celular): o fundo escuro passa a rolar.
+   Antes o body ficava travado (lockScroll) e o fundo não rolava: o painel começava colado no topo,
+   o X (que fica 1rem acima do painel) era cortado e o fim do texto era inalcançável.
+   overscroll-behavior evita que a rolagem "vaze" para a página de trás quando chega ao fim;
+   overflow-x escondido evita barra de rolagem horizontal por causa do X que sai do painel. */
+.popup-overlay {
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
