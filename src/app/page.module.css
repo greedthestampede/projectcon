@@ -810,9 +810,21 @@ nav.navBar {
     margin-right: 0.5rem;
   }
 
+  /* margin-bottom: eram 4rem; no celular isso deixava um vazio enorme entre o botão e o mapa.
+     1rem ainda separa o botão das mensagens de "enviado"/erro que aparecem logo abaixo dele. */
   .botaoForm {
     margin-top: 1rem;
     margin-right: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  /* Mapa de Contatos no celular: no desktop o mapa tem margens de -2rem em cima e embaixo, e o
+     rodapé cobre os 2rem de baixo (cortando ao meio os botões do mapa e o crédito do Google).
+     Aqui o mapa fica inteiro, no fluxo normal da página, com o rodapé logo abaixo dele. */
+  .mapa {
+    margin-top: 0;
+    margin-bottom: 0;
+    height: 300px;
   }
 }
 
